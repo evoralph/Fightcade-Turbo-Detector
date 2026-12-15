@@ -40,7 +40,7 @@ Visualize all six attack buttons simultaneously and investigate high-speed input
 
 Access locally saved replay data without downloading the same replay again.
 
-![Replay Cache](replay-cache.png)
+![Replay Cache](replay-cache-v2.png)
 
 ---
 

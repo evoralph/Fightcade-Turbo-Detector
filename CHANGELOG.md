@@ -9,108 +9,64 @@ documented in this file.
 
 ## [Unreleased]
 
-Future features, improvements, and fixes will be documented
-here as development progresses.
+### Planned Features & Improvements
 
-## [3.1.0] - 2026-12-14
+- Joystick and directional input analysis.
+- Directional input timelines.
+- Directional input timing statistics.
+- Combined directional and attack button visualization.
+- Expanded input pattern analysis.
+- Application version identification in exported HTML reports.
+- Additional replay compatibility improvements.
+- Continued user interface refinements.
 
-### First Official Public Release
+See the [Development Roadmap](ROADMAP.md) for additional information.
 
-#### Replay Analysis
+## [3.1.1] - Pending Release
 
-- Direct Fightcade replay downloading.
-- Automatic replay input decoding.
-- Individual player and button statistics.
-- Peak clicks-per-second (CPS) measurements.
-- Frame-by-frame input visualization.
-- One-frame and two-frame hold statistics.
-- Automatic turbo candidate detection.
-- Adjustable detection thresholds.
-- Reanalysis of previously downloaded replay data.
+### Branding & Maintenance Update
 
-#### Advanced Input Analysis
+#### Application Branding
 
-- Six-button simultaneous input timelines.
-- Combined CPS measurements.
-- High-speed input event detection.
-- Simultaneous button press analysis.
-- Press, hold, and release duration statistics.
-- Input timing consistency analysis.
-- Interactive peak CPS inspection.
-- Candidate burst timing visualization.
+- Updated developer branding to EVORALPH.
+- Updated main application header.
+- Updated application window titles.
+- Updated Multi-button Analysis window branding.
+- Updated Help and About information.
+- Updated HTML report branding.
+- Preserved the existing application theme and icon.
 
-#### Replay Management
+#### Executable & Distribution
 
-- Persistent local replay cache.
-- Recent replay history.
-- Saved replay analysis.
-- Replay folder access.
-- Download progress indicators.
-- Partial replay analysis.
-- Replay chat extraction.
+- Updated application version to 3.1.1.
+- Updated Windows executable version metadata.
+- Updated executable build configuration.
+- Updated standalone executable filename.
+- Updated project documentation and developer attribution.
+- Updated GitHub issue templates.
+- Updated GitHub social preview banner.
+- Maintained closed-source standalone distribution.
 
-#### Reporting
+#### Compatibility & Stability
 
-- HTML analysis report generation.
-- Detailed player input statistics.
-- Candidate burst reporting.
-- Replay metadata and analysis summaries.
+- Preserved existing replay analysis functionality.
+- Preserved existing detection algorithms and thresholds.
+- Preserved compatibility with previously cached replays.
+- Preserved persistent application settings.
+- Preserved HTML report generation.
+- No intentional changes to input detection behavior.
 
-#### User Interface
+#### Validation & Testing
 
-- Fightcade-inspired dark theme.
-- Color-coded player statistics.
-- Interactive frame-level timelines.
-- Persistent application settings.
-- Custom application icon.
-- Resizable application window.
-- Standalone Windows executable.
-- No separate Python installation required.
-
-#### Default Detection Settings
-
-| Setting | Default |
-| --- | --- |
-| Minimum CPS | 12 |
-| Minimum Presses | 8 |
-| Hold Consistency | 80% |
-
-#### Known Limitations
-
-- Primarily developed and tested with Super Street
-  Fighter II Turbo (ssf2xjr1).
-- Other Fightcade games have not been extensively tested.
-- Replay chat extraction may be incomplete.
-- Replay completeness and auxiliary packet handling
-  have not been independently verified.
-- Timing calculations assume 60 frames per second.
-- Windows SmartScreen may display a warning because
-  the executable is unsigned.
-- Detected input patterns are not definitive proof
-  of cheating or automated inputs.
-
-## Version Numbering
-
-The project uses the following version format:
-
-MAJOR.MINOR.PATCH
-
-- MAJOR: Significant application or architectural changes.
-- MINOR: New features and substantial improvements.
-- PATCH: Bug fixes and minor refinements.
-
-## Release History
-
-[Latest Release](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/latest)
-
-[All Releases](https://github.com/evoralph/Fightcade-Turbo-Detector/releases)
-
-[3.1.0]: https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.1.0
-
----
-
-**DEVELOPED BY EVORALPH**
-
-**VIBECODED BY EVORALPH**
-
-*Built for the fighting game community.*
+- Successful standalone executable compilation.
+- Successful application startup.
+- Verified Windows executable version information.
+- Verified main application branding.
+- Tested replay analysis using a 23,280-frame replay.
+- Tested six-button simultaneous input visualization.
+- Tested combined CPS calculations.
+- Tested high-speed input event scanning.
+- Tested HTML report generation.
+- Verified Help and About information.
+- Tested Replay Cache Manager functionality.
+- Successfully analyzed

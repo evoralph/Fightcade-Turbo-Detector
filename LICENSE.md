@@ -1,10 +1,10 @@
 # Fightcade Turbo Detector
 ## Proprietary Software License
 
-Copyright (c) 2026 Ralph (evoralph).
+Copyright (c) 2026 EVORALPH.
 All rights reserved for original project components.
 
-**VIBECODED BY RALPH**
+**VIBECODED BY EVORALPH**
 
 ## 1. License Grant
 
@@ -135,8 +135,8 @@ https://github.com/evoralph/Fightcade-Turbo-Detector
 
 ---
 
-**DEVELOPED BY RALPH**
+**DEVELOPED BY EVORALPH**
 
-**VIBECODED BY RALPH**
+**VIBECODED BY EVORALPH**
 
 *Built for the fighting game community.*

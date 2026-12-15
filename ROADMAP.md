@@ -2,7 +2,7 @@
 
 **FIGHTCADE / TURBO DETECTOR**
 
-**VIBECODED BY RALPH**
+**VIBECODED BY EVORALPH**
 
 ## Current Release: v3.1.0
 
@@ -216,8 +216,8 @@ No specific release dates or feature commitments are guaranteed.
 
 ---
 
-**DEVELOPED BY RALPH**
+**DEVELOPED BY EVORALPH**
 
-**VIBECODED BY RALPH**
+**VIBECODED BY EVORALPH**
 
 *Built for the fighting game community.*

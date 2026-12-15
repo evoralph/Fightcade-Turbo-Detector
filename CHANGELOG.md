@@ -2,7 +2,7 @@
 
 **FIGHTCADE / TURBO DETECTOR**
 
-**VIBECODED BY RALPH**
+**VIBECODED BY EVORALPH**
 
 All notable changes to Fightcade Turbo Detector will be
 documented in this file.
@@ -109,8 +109,8 @@ MAJOR.MINOR.PATCH
 
 ---
 
-**DEVELOPED BY RALPH**
+**DEVELOPED BY EVORALPH**
 
-**VIBECODED BY RALPH**
+**VIBECODED BY EVORALPH**
 
 *Built for the fighting game community.*

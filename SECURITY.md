@@ -2,7 +2,7 @@
 
 **FIGHTCADE / TURBO DETECTOR**
 
-**VIBECODED BY RALPH**
+**VIBECODED BY EVORALPH**
 
 ## Supported Versions
 
@@ -116,8 +116,8 @@ Fightcade Turbo Detector is not affiliated with Fightcade or Capcom.
 
 ---
 
-**DEVELOPED BY RALPH**
+**DEVELOPED BY EVORALPH**
 
-**VIBECODED BY RALPH**
+**VIBECODED BY EVORALPH**
 
 *Built for the fighting game community.*

@@ -2,7 +2,7 @@
 
 **FIGHTCADE / TURBO DETECTOR**
 
-**VIBECODED BY RALPH**
+**VIBECODED BY EVORALPH**
 
 ## Our Commitment
 
@@ -86,8 +86,8 @@ The project maintainer does not act as an official authority on competitive inte
 
 ---
 
-**DEVELOPED BY RALPH**
+**DEVELOPED BY EVORALPH**
 
-**VIBECODED BY RALPH**
+**VIBECODED BY EVORALPH**
 
 *Built for the fighting game community.*

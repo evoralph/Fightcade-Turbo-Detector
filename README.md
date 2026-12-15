@@ -1,6 +1,6 @@
 # FIGHTCADE / TURBO DETECTOR
 
-### VIBECODED BY RALPH
+### VIBECODED BY EVORALPH
 
 [![Latest Release](https://img.shields.io/github/v/release/evoralph/Fightcade-Turbo-Detector?style=for-the-badge&color=success)](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/evoralph/Fightcade-Turbo-Detector/total?style=for-the-badge&color=blue)](https://github.com/evoralph/Fightcade-Turbo-Detector/releases)
@@ -371,11 +371,11 @@ Use and distribution of the application are subject to the terms described in th
 </p>
 
 <p align="center">
-  <b>DEVELOPED BY RALPH</b>
+  <b>DEVELOPED BY EVORALPH</b>
 </p>
 
 <p align="center">
-  <b>VIBECODED BY RALPH</b>
+  <b>VIBECODED BY EVORALPH</b>
 </p>
 
 <p align="center">

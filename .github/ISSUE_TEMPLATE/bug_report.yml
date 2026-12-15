@@ -1,0 +1,128 @@
+name: Bug Report
+description: Report a problem with Fightcade Turbo Detector
+title: "[BUG]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Fightcade Turbo Detector
+        **VIBECODED BY RALPH**
+
+        Thank you for helping improve Fightcade Turbo Detector.
+        Please provide as much detail as possible.
+
+  - type: input
+    id: version
+    attributes:
+      label: Application Version
+      description: Which version are you using?
+      placeholder: "Example: v3.1.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Operating System
+      options:
+        - Windows 11
+        - Windows 10
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Issue Category
+      options:
+        - Application startup
+        - Replay downloading
+        - Replay decoding
+        - Input statistics
+        - Turbo candidate detection
+        - Multi-button analysis
+        - Chat extraction
+        - HTML report exporting
+        - Replay cache
+        - User interface
+        - Performance
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: game
+    attributes:
+      label: Fightcade Game
+      placeholder: "Example: ssf2xjr1"
+    validations:
+      required: false
+
+  - type: input
+    id: replay
+    attributes:
+      label: Replay URL
+      description: Optional. Only provide a replay URL if you are comfortable sharing it publicly.
+      placeholder: "https://replay.fightcade.com/..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the Bug
+      description: Explain what went wrong.
+      placeholder: Describe the issue here.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Launch the application.
+        2. Paste a replay URL.
+        3. Click Analyze URL.
+        4. Describe what happens.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: errors
+    attributes:
+      label: Error Messages
+      description: Paste any relevant error messages.
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots and Additional Information
+      description: Attach relevant screenshots or provide additional details. Conceal player names, private information and replay identifiers when appropriate.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have checked for existing reports of this issue.
+          required: true
+        - label: I understand that detected input patterns are not definitive proof of cheating.
+          required: true
+        - label: I have reviewed my report for private or identifying information.
+          required: true

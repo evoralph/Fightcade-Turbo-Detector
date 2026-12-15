@@ -19,6 +19,29 @@ Fightcade Turbo Detector is a standalone Windows application designed to analyze
 
 **Standalone Windows executable | No installation | No Python required**
 
+
+---
+
+## Screenshots
+
+### Main Interface
+
+Analyze replay inputs, compare player statistics, and investigate frame-level button timing.
+
+![Main Interface](main-interface.png)
+
+### Multi-Button Analysis
+
+Visualize all six attack buttons simultaneously and investigate high-speed input events.
+
+![Multi-Button Analysis](multi-button-analysis.png)
+
+### Replay Cache
+
+Access locally saved replay data without downloading the same replay again.
+
+![Replay Cache](replay-cache.png)
+
 ---
 
 ## Features

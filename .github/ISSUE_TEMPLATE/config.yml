@@ -1,1 +1,5 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Community Discussions
+    url: https://github.com/evoralph/Fightcade-Turbo-Detector/discussions
+    about: Ask questions, share feedback, and discuss replay analysis with the community.

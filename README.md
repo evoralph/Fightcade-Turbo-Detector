@@ -45,7 +45,21 @@ Download the executable directly from the official GitHub Releases page.
 
 ---
 
+## Release Update: v3.1.1
+
+**Status: Pending publication.**
+
+This maintenance release updates application and HTML report branding to EVORALPH, updates Windows executable version metadata, and preserves existing detection algorithms and thresholds.
+
+Validation included replay analysis, six-button timelines, high-speed event scanning, HTML report export, and cached replay analysis of 232,740 frames. These smoke tests do not establish replay completeness or full regression coverage.
+
+See the [Changelog](CHANGELOG.md) for details.
+
+---
+
 ## Screenshots
+
+Screenshots may show an earlier application version.
 
 ### Main Interface
 
@@ -146,7 +160,7 @@ Previously downloaded replays can be accessed through the replay cache without d
 | Internet | Required for replay downloading |
 | Tested Game | Super Street Fighter II Turbo (ssf2xjr1) |
 | Input Analysis | Six attack buttons |
-| Directional Input Analysis | Planned for a future release |
+| Directional Input Analysis | Planned for v3.2.0 |
 | Report Format | HTML |
 | Distribution | Official GitHub Releases |
 
@@ -201,6 +215,8 @@ Fightcade Turbo Detector is intended to evolve into a more comprehensive fightin
 
 ### Upcoming Development Priorities
 
+**Target feature release: v3.2.0.** Scope and timing remain subject to development and testing.
+
 #### Joystick and Directional Input Analysis
 
 - Eight-way directional input decoding
@@ -233,6 +249,7 @@ Fightcade Turbo Detector is intended to evolve into a more comprehensive fightin
 - Side-by-side replay comparisons
 - Additional Fightcade game compatibility
 - CSV and JSON analysis exports
+- Application version identification in exported HTML reports
 - Anonymous report exporting
 - Automatic update notifications
 

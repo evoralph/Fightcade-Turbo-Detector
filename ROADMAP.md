@@ -8,9 +8,9 @@
 
 | Version | Status | Development Focus |
 | --- | --- | --- |
-| v3.1.0 | Public Release | Initial public release |
-| v3.1.1 | Pending Publication | Branding and maintenance update |
-| v3.2.0 | Planned | Joystick and directional input analysis |
+| v3.1.0 | Released | Initial public release |
+| v3.1.1 | Latest Release | Branding and maintenance update |
+| v3.2.0 | Next Planned Release | Joystick and directional input analysis |
 | v3.3.0 | Proposed | Special move recognition and charge analysis |
 | v3.4.0 | Proposed | Advanced macro candidate detection |
 | v3.5.0 | Proposed | Expanded replay and player analysis |
@@ -54,6 +54,10 @@
 
 ## v3.1.1 - Branding & Maintenance Update
 
+**Status: Released**
+
+**Release Date: December 15, 2026**
+
 ### Application Updates
 
 - [x] EVORALPH application branding
@@ -78,22 +82,27 @@
 - [x] Replay cache testing
 - [x] Large replay processing test with 232,740 frames
 - [x] SHA-256 checksum generation
+- [x] GitHub release asset checksum verification
 - [x] Updated repository documentation
 - [x] Updated GitHub issue templates
 - [x] Updated GitHub social preview banner
-- [ ] Updated application screenshots
-- [ ] Third-party licensing verification
-- [ ] Official v3.1.1 public release
+- [x] Updated application screenshots
+- [x] Official v3.1.1 public release
 
-This release focuses on branding and maintenance rather than introducing new detection algorithms.
+This release focuses on branding and maintenance rather
+than introducing new detection algorithms.
+
+[View Official v3.1.1 Release](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.1.1)
 
 ---
 
 ## v3.2.0 - Joystick & Directional Input Analysis
 
-**Next Planned Feature Release**
+**Status: Next Planned Feature Release**
 
-The primary objective of v3.2.0 is to expand replay analysis beyond the six attack buttons by introducing frame-level joystick and directional input analysis.
+The primary objective of v3.2.0 is to expand replay
+analysis beyond the six attack buttons by introducing
+frame-level joystick and directional input analysis.
 
 ### Phase 1: Directional Input Decoding
 
@@ -131,9 +140,11 @@ The primary objective of v3.2.0 is to expand replay analysis beyond the six atta
 | 2 | Down | ↓ |
 | 3 | Down-Right | ↘ |
 
-Directional notation will initially represent absolute recorded directions.
+Directional notation will initially represent absolute
+recorded directions.
 
-Character-facing-relative notation may be considered later if reliable facing information is available.
+Character-facing-relative notation may be considered
+later if reliable facing information is available.
 
 ### Phase 3: Directional Input Statistics
 
@@ -184,7 +195,9 @@ Character-facing-relative notation may be considered later if reliable facing in
 - [ ] Generate SHA-256 checksum
 - [ ] Publish official v3.2.0 release
 
-Directional input decoding must be validated before advanced motion recognition or directional automation detection is introduced.
+Directional input decoding must be validated before
+advanced motion recognition or directional automation
+detection is introduced.
 
 ---
 
@@ -226,9 +239,11 @@ Directional input decoding must be validated before advanced motion recognition 
 - [ ] Character-facing-relative directional notation, where supported
 - [ ] Simultaneous opposing cardinal direction (SOCD) analysis, where supported by replay data
 
-Recorded replay inputs may not preserve every physical controller input or pre-processing directional state.
+Recorded replay inputs may not preserve every physical
+controller input or pre-processing directional state.
 
-Motion recognition will depend on validated directional decoding and applicable game-specific input rules.
+Motion recognition will depend on validated directional
+decoding and applicable game-specific input rules.
 
 ---
 
@@ -246,7 +261,8 @@ Motion recognition will depend on validated directional decoding and applicable 
 - [ ] Controlled macro detection validation
 - [ ] False-positive evaluation
 
-Repeated input patterns alone do not establish that a player is using a macro or other automated input method.
+Repeated input patterns alone do not establish that a
+player is using a macro or other automated input method.
 
 ---
 
@@ -294,8 +310,84 @@ Repeated input patterns alone do not establish that a player is using a macro or
 
 ## v4.0.0 - Long-Term Vision
 
-Develop Fightcade Turbo Detector into a comprehensive fighting-game input analysis platform.
+Develop Fightcade Turbo Detector into a comprehensive
+fighting-game input analysis platform.
 
 ### Long-Term Goals
 
-- Improve detection accuracy through
+- Improve detection accuracy through controlled testing.
+- Analyze both directional and attack inputs at the frame level.
+- Improve recognition of potentially automated input patterns.
+- Improve compatibility across supported fighting games.
+- Improve replay analysis reliability and reproducibility.
+- Maintain a lightweight, standalone Windows application.
+- Maintain closed-source application distribution.
+- Provide transparent and understandable analysis results.
+- Support community-driven development priorities.
+- Promote fair and responsible competitive play.
+
+---
+
+## Community Feedback
+
+Community suggestions will help determine future
+development priorities.
+
+Users are encouraged to submit feature requests,
+report bugs, and participate in development discussions.
+
+- [Request a Feature](https://github.com/evoralph/Fightcade-Turbo-Detector/issues/new/choose)
+- [Report a Bug](https://github.com/evoralph/Fightcade-Turbo-Detector/issues/new/choose)
+- [Join Community Discussions](https://github.com/evoralph/Fightcade-Turbo-Detector/discussions)
+- [View the Changelog](CHANGELOG.md)
+- [Download the Latest Release](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/latest)
+
+---
+
+## Development Philosophy
+
+Accuracy, reliability, transparency, reproducibility,
+and ease of use remain the primary development priorities.
+
+Fightcade Turbo Detector is designed to help users
+investigate and understand fighting-game input behavior
+through detailed replay analysis.
+
+The application is intended to provide measurable input
+data, not to automatically determine whether a player
+is cheating.
+
+Unusual input patterns, high CPS measurements, repeated
+sequences, and frame-perfect inputs do not independently
+constitute definitive proof of cheating or automated inputs.
+
+Analysis results should always be interpreted responsibly
+and within the appropriate gameplay context.
+
+New detection methods should be supported by controlled
+testing before being presented as reliable investigative tools.
+
+---
+
+## Roadmap Disclaimer
+
+This roadmap represents potential development goals.
+
+Features, priorities, version assignments, and implementation
+plans may change as development progresses.
+
+Certain features may depend on the availability, accuracy,
+and limitations of Fightcade replay data.
+
+Proposed features are not currently available unless
+explicitly documented in the corresponding release notes.
+
+No specific release dates or feature commitments are guaranteed.
+
+---
+
+**DEVELOPED BY EVORALPH**
+
+**VIBECODED BY EVORALPH**
+
+*Built for the fighting game community.*

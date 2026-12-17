@@ -9,8 +9,8 @@
 | Version | Status | Development Focus |
 | --- | --- | --- |
 | v3.1.0 | Released | Initial public release |
-| v3.1.1 | Latest Release | Branding and maintenance update |
-| v3.2.0 | Next Planned Release | Joystick and directional input analysis |
+| v3.1.1 | Released | Branding and maintenance update |
+| v3.2.0 | Latest Release | Joystick, SOCD and macro candidate analysis |
 | v3.3.0 | Proposed | Special move recognition and charge analysis |
 | v3.4.0 | Proposed | Advanced macro candidate detection |
 | v3.5.0 | Proposed | Expanded replay and player analysis |
@@ -96,37 +96,33 @@ than introducing new detection algorithms.
 
 ---
 
-## v3.2.0 - Joystick & Directional Input Analysis
+## v3.2.0 - Joystick, SOCD & Macro Analysis
 
-**Status: Next Planned Feature Release**
+**Status: Released | 2026-12-16**
 
-The primary objective of v3.2.0 is to expand replay
-analysis beyond the six attack buttons by introducing
-frame-level joystick and directional input analysis.
+### Completed Features
 
-### Phase 1: Directional Input Decoding
+- [x] Four-cardinal, eight-way, neutral and SOCD input decoding
+- [x] Frame-level directional and attack-button timelines
+- [x] Screen-relative numpad notation
+- [x] SOCD event and player summaries
+- [x] Directional frequency, hold and transition statistics
+- [x] SOCD timing intervals and configurable clusters
+- [x] Exact repeated-direction patterns
+- [x] Exact repeated-input macro candidate groups and configurable thresholds
+- [x] Matching occurrence timelines and sortable columns
+- [x] Macro/SOCD correlation
+- [x] Animated arcade joystick and six-button visualizer
+- [x] Playback controls and single reusable visualizer window
+- [x] Automatic high-speed, SOCD and macro counts
+- [x] Application version and expanded analysis in HTML reports
+- [x] Controlled directional/SOCD and synthetic macro testing
+- [x] Final executable build, release verification and public documentation
 
-- [ ] Identify directional input bit mappings
-- [ ] Decode Up, Down, Left, and Right inputs
-- [ ] Decode diagonal directional inputs
-- [ ] Detect neutral directional states
-- [ ] Validate directional inputs against known gameplay sequences
-- [ ] Verify directional input decoding for both players
-- [ ] Verify compatibility with previously cached replay data
-- [ ] Investigate unsupported or contradictory directional states
+Recorded opposing inputs and repeated timing patterns are investigative data,
+not proof of cheating. Some physical inputs are cleaned before capture.
 
-### Phase 2: Directional Input Visualization
-
-- [ ] Eight-way directional input visualization
-- [ ] Frame-by-frame directional input history
-- [ ] Dedicated directional input timeline
-- [ ] Visual directional input indicators
-- [ ] Neutral position visualization
-- [ ] Traditional fighting-game numpad notation
-- [ ] Directional arrow notation
-- [ ] Player-specific directional input inspection
-
-### Planned Directional Input Notation
+### Directional Input Notation
 
 | Numpad | Direction | Symbol |
 | --- | --- | --- |
@@ -140,64 +136,10 @@ frame-level joystick and directional input analysis.
 | 2 | Down | ↓ |
 | 3 | Down-Right | ↘ |
 
-Directional notation will initially represent absolute
-recorded directions.
+Notation represents absolute screen directions. Character-facing-relative
+notation remains a future possibility if reliable facing data is available.
 
-Character-facing-relative notation may be considered
-later if reliable facing information is available.
-
-### Phase 3: Directional Input Statistics
-
-- [ ] Individual directional input counts
-- [ ] Directional input frequency statistics
-- [ ] Directional hold duration statistics
-- [ ] Directional release duration statistics
-- [ ] Directional transition timing analysis
-- [ ] Neutral duration statistics
-- [ ] Directional input timing consistency
-- [ ] Peak directional input frequency
-- [ ] Directional input distribution statistics
-
-### Phase 4: Combined Input Analysis
-
-- [ ] Combined joystick and attack button timelines
-- [ ] Simultaneous directional and attack input visualization
-- [ ] Directional and attack input synchronization
-- [ ] Combined frame-level input inspection
-- [ ] Directional input inspection during candidate bursts
-- [ ] Directional input inspection during high-speed events
-- [ ] Improved timeline navigation and zoom controls
-
-### Phase 5: Reporting Improvements
-
-- [ ] Include application version in exported HTML reports
-- [ ] Include directional input statistics in HTML reports
-- [ ] Include directional input analysis summaries
-- [ ] Improve report readability
-- [ ] Investigate anonymous report exporting
-
-### Phase 6: Validation and Release Testing
-
-- [ ] Controlled directional input testing
-- [ ] Validate all eight directions and neutral
-- [ ] Validate simultaneous directional and attack inputs
-- [ ] Compare decoded inputs against known gameplay sequences
-- [ ] Verify existing button statistics remain unchanged
-- [ ] Verify existing turbo candidate detection remains unchanged
-- [ ] Test previously cached replays
-- [ ] Test newly downloaded replays
-- [ ] Test large replay processing
-- [ ] Test HTML report generation
-- [ ] Test application performance and stability
-- [ ] Update application documentation
-- [ ] Update GitHub screenshots
-- [ ] Build standalone Windows executable
-- [ ] Generate SHA-256 checksum
-- [ ] Publish official v3.2.0 release
-
-Directional input decoding must be validated before
-advanced motion recognition or directional automation
-detection is introduced.
+[View Official v3.2.0 Release](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.2.0)
 
 ---
 
@@ -237,7 +179,7 @@ detection is introduced.
 - [ ] Special move input timing statistics
 - [ ] Directional and attack input synchronization analysis
 - [ ] Character-facing-relative directional notation, where supported
-- [ ] Simultaneous opposing cardinal direction (SOCD) analysis, where supported by replay data
+- [ ] Further SOCD behavior and directional/attack timing investigations, where supported by replay data
 
 Recorded replay inputs may not preserve every physical
 controller input or pre-processing directional state.
@@ -249,15 +191,13 @@ decoding and applicable game-specific input rules.
 
 ## v3.4.0 - Proposed Advanced Macro Analysis
 
-- [ ] Potential macro input pattern detection
-- [ ] Repeated multi-button sequence recognition
-- [ ] Repeated joystick sequence recognition
-- [ ] Combined joystick and button sequence recognition
-- [ ] Frame-perfect input repetition analysis
+- [ ] Expand exact repeated-input screening to additional pattern types and near-matches
+- [ ] Mirrored or character-facing-relative sequence comparisons, where supported
+- [ ] Variable-timing multi-button and joystick sequence comparisons
 - [ ] Input sequence timing comparisons
 - [ ] Repeated special move execution comparisons
 - [ ] Statistical input consistency analysis
-- [ ] Configurable macro candidate detection thresholds
+- [ ] Expand and calibrate macro candidate detection thresholds
 - [ ] Controlled macro detection validation
 - [ ] False-positive evaluation
 
@@ -391,3 +331,4 @@ No specific release dates or feature commitments are guaranteed.
 **VIBECODED BY EVORALPH**
 
 *Built for the fighting game community.*
+

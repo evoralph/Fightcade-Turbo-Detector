@@ -9,22 +9,56 @@ documented in this file.
 
 ## [Unreleased]
 
-### Planned Features & Improvements (v3.2.0)
+Future improvements will be documented here. See [Development Roadmap](ROADMAP.md).
 
-- Joystick and directional input analysis.
-- Eight-way directional input decoding.
-- Neutral position detection.
-- Directional input timelines.
-- Directional input timing statistics.
-- Combined directional and attack button visualization.
-- Traditional fighting-game input notation.
-- Expanded input pattern analysis.
-- Application version identification in exported HTML reports.
-- Additional replay compatibility improvements.
-- Continued user interface refinements.
-- Controlled directional input validation.
+---
 
-See the [Development Roadmap](ROADMAP.md) for additional information.
+## [3.2.0] - 2026-12-16
+
+### Joystick, SOCD & Macro Analysis
+
+- Added frame-level four-cardinal, eight-way, neutral and opposing-direction input decoding.
+- Added SOCD event detection for Left + Right, Up + Down and both axes, with player/type filters, exact frame ranges and durations.
+- Added direction-state counts, frequency, hold statistics, combined directional and six-button timelines and screen-relative numpad notation.
+- Added Directional Pattern Analyzer: cardinal holds, exact-state transitions, SOCD hold/onset histograms and adjustable timing clusters, direction-only repeats, and macro/SOCD correlation.
+- Added exact repeated-input macro candidate analysis, configurable scan settings, matching occurrence lists and input timelines.
+- Added animated, scalable top-down arcade input visualizer with visible joystick shaft, six buttons, press-onset effects, playback controls and a single reusable window.
+- Added sortable macro candidate columns and retained selection during sorting.
+- Added automatic high-speed, SOCD and macro candidate counts on the main screen, with cached completed results.
+- Improved analysis window contrast, filters, tabs and navigation.
+- Added application version and directional, SOCD, macro and directional pattern analysis to HTML reports.
+- Clarified standalone SOCD totals versus macro/SOCD overlap in HTML reports, including quick navigation and explicit zero-match explanations.
+- Retained existing turbo screening defaults (12 CPS, 8 presses, 80% hold consistency), replay cache and portable executable distribution.
+
+### Validation
+
+- Controlled opposing-direction replay: 3 events / 629 SOCD frames for the test player.
+- Earlier internal revisions were checked against 269,040 decoded frames across four supplied replays; synthetic test cases also passed.
+- Final Windows executable validation: Maintainer-supplied Windows x64 executable; executable format, version metadata and SHA-256 verified. HTML report changes passed synthetic regression checks.
+
+### Known Limitations
+
+- Developed for Super Street Fighter II Turbo (ssf2xjr1); other games have not been extensively tested.
+- Replay completeness, auxiliary packets and chat extraction remain subject to limitations.
+- Timing assumes 60 fps; directions are screen-relative, not character-facing-relative.
+- Recorded opposing directions can be hidden by controller/emulator SOCD cleaning.
+- Macro groups may overlap; exact-match analysis is not proof of macros or automation. It may miss variable timing, mirrored motions and patterns outside the selected bounds.
+- The visualizer displays recorded input states, not the player's physical controller.
+- Windows may show a SmartScreen warning because the executable is unsigned.
+
+### Release Information
+
+| Property | Details |
+| --- | --- |
+| Version | 3.2.0 |
+| Release Date | 2026-12-16 |
+| Platform | Windows 10 / 11 |
+| Distribution | Portable executable |
+| Filename | Fightcade_Turbo_Detector_v3_2_0.exe |
+| File Size | 18.51 MiB (19,405,253 bytes) |
+| SHA-256 | `72816F8191372E3AFF838355420AF92B00CDB1851BE44D890947D66D16A4A2E0` |
+
+**[View Official v3.2.0 Release](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.2.0)**
 
 ---
 
@@ -215,6 +249,7 @@ The project uses the following version format:
 
 | Version | Release Date | Description |
 | --- | --- | --- |
+| [v3.2.0](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.2.0) | 2026-12-16 | Joystick, SOCD & Macro Analysis |
 | [v3.1.1](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.1.1) | 2026-12-15 | Branding & Maintenance Update |
 | [v3.1.0](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.1.0) | 2026-12-14 | First Official Public Release |
 
@@ -244,3 +279,4 @@ sponsored by Fightcade or Capcom.
 **VIBECODED BY EVORALPH**
 
 *Built for the fighting game community.*
+

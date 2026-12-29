@@ -2,10 +2,32 @@
 
 **FIGHTCADE / TURBO DETECTOR**
 
-**VIBECODED BY EVORALPH**
-
 All notable changes to Fightcade Turbo Detector will be
 documented in this file.
+
+## [3.3.0] - 2026-12-28
+
+### Street Fighter II & III Multi-Game Update
+
+- Added 195 FBNeo decoder profiles across CPS1, CPS2 and CPS3, including regional revisions and variants.
+- Initial replay compatibility checks completed for ten core game IDs: `sf2`, `sf2ce`, `sf2hf`, `ssf2`, `ssf2xjr1`, `ssf2tnl`, `hsf2`, `sfiii`, `sfiii2` and `sfiii3nr1`.
+- Automatic game identification from replay URLs, per-game record layout validation and improved auxiliary packet handling.
+- Updated EVORALPH visual identity, Windows icon and branded HTML reports.
+- Automatic replay duration calculation, cached capture lengths, optional public listing estimates and live captured-length display.
+- Preserved existing Turbo, SOCD, Macro, Directional Pattern, High-Speed and input visualizer features.
+- Preserved existing SSF2X replay-cache access; separate namespaces for other games. Updated version uses a separate settings file seeded from existing preferences.
+- 30 offline regression tests passed; maintainer confirmed the final build works.
+
+### Limitations
+
+- Other profiles are source-derived; not all revisions have been individually live-tested.
+- Replay completeness and physical input mapping are not independently verified. Timing uses nominal 60 fps.
+- Fightcade listing metadata may be inaccessible. Uncached replay length is then calculated during capture; the total length and ETA are not available in advance.
+- Detected patterns remain investigative candidates, not proof of cheating.
+
+**[View Official v3.3.0 Release](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.3.0)**
+
+---
 
 ## v3.2.1 | Maintenance Update
 
@@ -254,6 +276,8 @@ The project uses the following version format:
 
 | Version | Release Date | Description |
 | --- | --- | --- |
+| [v3.3.0](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.3.0) | 2026-12-28 | Street Fighter II & III Multi-Game Update |
+| [v3.2.1](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.2.1) | See release | Maintenance Update |
 | [v3.2.0](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.2.0) | 2026-12-16 | Joystick, SOCD & Macro Analysis |
 | [v3.1.1](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.1.1) | 2026-12-15 | Branding & Maintenance Update |
 | [v3.1.0](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.1.0) | 2026-12-14 | First Official Public Release |
@@ -280,8 +304,6 @@ sponsored by Fightcade or Capcom.
 ---
 
 **DEVELOPED BY EVORALPH**
-
-**VIBECODED BY EVORALPH**
 
 *Built for the fighting game community.*
 

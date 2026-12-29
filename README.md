@@ -1,6 +1,6 @@
 # FIGHTCADE / TURBO DETECTOR
 
-### VIBECODED BY EVORALPH
+### EVORALPH
 
 [![Latest Release](https://img.shields.io/github/v/release/evoralph/Fightcade-Turbo-Detector?style=for-the-badge&color=success)](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/evoralph/Fightcade-Turbo-Detector/total?style=for-the-badge&color=blue)](https://github.com/evoralph/Fightcade-Turbo-Detector/releases)
@@ -45,23 +45,25 @@ Download the executable directly from the official GitHub Releases page.
 
 ---
 
-## Release Update: v3.2.1
+## Release Update: v3.3.0
 
-**Status:** Published | Maintenance update
+**Street Fighter II & III — Multi-Game Update**
 
-**[Download v3.2.1](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.2.1)**
+**[Download v3.3.0](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.3.0)**
 
-The current release includes directional and SOCD analysis, exact repeated-input macro candidate analysis, directional pattern statistics, and an animated arcade input visualizer. Main-window event counts and sortable macro candidate tables make it easier to identify sequences worth investigating.
+- Expanded FBNeo decoder profiles across the Street Fighter II and III arcade families.
+- Automatically identifies the game and input record layout from the replay URL.
+- Updated EVORALPH visual identity, executable icon and HTML report styling.
+- Replay duration is calculated automatically from captured frames; cached captures and available public listing metadata can provide a length earlier.
+- Retains Turbo, SOCD, Macro, Directional Pattern and High-Speed analysis, plus the input visualizer.
 
-The existing turbo screening tools, replay cache and portable Windows distribution remain available.
-
-See the [Changelog](CHANGELOG.md) and [official release notes](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.2.1) for details.
+See the [Changelog](CHANGELOG.md) for validation details and limitations.
 
 ---
 
 ## Screenshots
 
-The screenshots below illustrate the v3.1.1 interface. New v3.2.0 screenshots will be added as available.
+The screenshots below illustrate an earlier interface. Version 3.3.0 uses the updated EVORALPH branding.
 
 ### Main Interface
 
@@ -88,6 +90,7 @@ Access locally saved replay data without downloading the same replay again.
 ### Replay Analysis
 
 - Direct Fightcade replay downloading
+- Automatic game identification and replay duration calculation
 - Automatic replay input decoding
 - Individual player input statistics
 - Individual button CPS statistics
@@ -147,7 +150,7 @@ Access locally saved replay data without downloading the same replay again.
 
 ### Application
 
-- Fightcade-inspired dark interface
+- EVORALPH dark interface
 - Color-coded player statistics
 - Persistent application settings
 - Resizable application window
@@ -181,15 +184,18 @@ Previously downloaded replays can be accessed through the replay cache without d
 | Installation | Portable executable |
 | Python | Not required |
 | Internet | Required for replay downloading |
-| Tested Game | Super Street Fighter II Turbo (ssf2xjr1) |
+| Supported families | Street Fighter II and Street Fighter III (FBNeo arcade) |
+| Decoder profiles | 195 driver IDs, including regional revisions and variants |
 | Input Analysis | Six attack buttons and four cardinal directions |
 | Directional Input Analysis | Eight-way, neutral, SOCD, and exact-state patterns |
 | Report Format | HTML |
 | Distribution | Official GitHub Releases |
 
-Other Fightcade games have not been extensively tested.
+### Tested game IDs
 
-Additional game compatibility is being considered for future development.
+Initial replay compatibility checks were completed for `sf2`, `sf2ce`, `sf2hf`, `ssf2`, `ssf2xjr1`, `ssf2tnl`, `hsf2`, `sfiii`, `sfiii2` and `sfiii3nr1`. Other decoder profiles are source-derived and not individually live-tested. Physical input mapping and replay completeness have not been independently verified. Other game families and emulator formats are not supported.
+
+Replay lengths use nominal 60 fps. For an uncached replay, public listing metadata may be unavailable; the application calculates the captured length during download. A pre-download total or ETA is not guaranteed. No browser extension or login is required.
 
 ---
 
@@ -386,10 +392,6 @@ Use and distribution of the application are subject to the terms described in th
 
 <p align="center">
   <b>DEVELOPED BY EVORALPH</b>
-</p>
-
-<p align="center">
-  <b>VIBECODED BY EVORALPH</b>
 </p>
 
 <p align="center">

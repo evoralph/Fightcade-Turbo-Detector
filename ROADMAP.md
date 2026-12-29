@@ -2,16 +2,16 @@
 
 **FIGHTCADE / TURBO DETECTOR**
 
-**VIBECODED BY EVORALPH**
-
 ## Project Status
 
 | Version | Status | Development Focus |
 | --- | --- | --- |
 | v3.1.0 | Released | Initial public release |
 | v3.1.1 | Released | Branding and maintenance update |
-| v3.2.0 | Latest Release | Joystick, SOCD and macro candidate analysis |
-| v3.3.0 | Proposed | Special move recognition and charge analysis |
+| v3.2.0 | Released | Joystick, SOCD and macro candidate analysis |
+| v3.2.1 | Released | Maintenance update |
+| v3.3.0 | Latest Release | SFII/SFIII multi-game support and EVORALPH branding |
+| Future | Proposed | Special move recognition and charge analysis |
 | v3.4.0 | Proposed | Advanced macro candidate detection |
 | v3.5.0 | Proposed | Expanded replay and player analysis |
 | v4.0.0 | Long-Term Goal | Comprehensive fighting-game input analysis platform |
@@ -142,6 +142,25 @@ notation remains a future possibility if reliable facing data is available.
 
 ---
 
+## v3.3.0 - Street Fighter II & III Multi-Game Update
+
+**Status: Released | 2026-12-28**
+
+- [x] FBNeo CPS1, CPS2 and CPS3 game profiles (195 driver IDs)
+- [x] Automatic game identification and per-game input layout validation
+- [x] Initial replay compatibility checks for ten core game IDs
+- [x] Updated EVORALPH application branding and HTML reports
+- [x] Automatic captured replay duration and cached duration lookup
+- [x] Live captured-length and partial-capture indicators
+- [x] 30 offline regression tests
+- [ ] Individually validate remaining source-derived game profiles
+- [ ] Independently verify input mapping and replay completeness
+- [ ] Investigate reliable pre-download duration metadata for uncached replays
+
+[View Official v3.3.0 Release](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.3.0)
+
+---
+
 ## Ongoing Detection Improvements
 
 - [ ] Improve replay decoding reliability
@@ -164,7 +183,7 @@ notation remains a future possibility if reliable facing data is available.
 
 ---
 
-## v3.3.0 - Proposed Advanced Directional Analysis
+## Future - Proposed Advanced Directional Analysis
 
 - [ ] Special move motion recognition
 - [ ] Quarter-circle forward and backward motion analysis
@@ -324,8 +343,6 @@ No specific release dates or feature commitments are guaranteed.
 ---
 
 **DEVELOPED BY EVORALPH**
-
-**VIBECODED BY EVORALPH**
 
 *Built for the fighting game community.*
 

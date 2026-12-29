@@ -40,7 +40,6 @@
 
 ### Replay Management and Reporting
 
-- [x] Replay chat extraction
 - [x] Replay cache management
 - [x] Recent replay history
 - [x] Saved replay reanalysis
@@ -158,8 +157,6 @@ notation remains a future possibility if reliable facing data is available.
 ## Ongoing Application Improvements
 
 - [ ] Improve replay download performance where possible
-- [ ] Improve chat extraction accuracy
-- [ ] Improve chat sender identification
 - [ ] Add automatic update notifications
 - [ ] Improve error reporting and diagnostics
 - [ ] Add anonymous report exporting

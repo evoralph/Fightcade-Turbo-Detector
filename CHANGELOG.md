@@ -7,6 +7,11 @@
 All notable changes to Fightcade Turbo Detector will be
 documented in this file.
 
+## v3.2.1 | Maintenance Update
+
+- General maintenance and interface refinements.
+- In-game chat viewing and export are no longer available.
+
 ## [Unreleased]
 
 Future improvements will be documented here. See [Development Roadmap](ROADMAP.md).

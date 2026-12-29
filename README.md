@@ -45,17 +45,17 @@ Download the executable directly from the official GitHub Releases page.
 
 ---
 
-## Release Update: v3.2.0
+## Release Update: v3.2.1
 
-**Status: Published | 2026-12-16**
+**Status:** Published | Maintenance update
 
-**[Download v3.2.0](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.2.0)**
+**[Download v3.2.1](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.2.1)**
 
-This major feature update introduces directional and SOCD analysis, exact repeated-input macro candidate analysis, directional pattern statistics, and an animated arcade input visualizer. Main-window event counts and sortable macro candidate tables make it easier to identify sequences worth investigating.
+The current release includes directional and SOCD analysis, exact repeated-input macro candidate analysis, directional pattern statistics, and an animated arcade input visualizer. Main-window event counts and sortable macro candidate tables make it easier to identify sequences worth investigating.
 
 The existing turbo screening tools, replay cache and portable Windows distribution remain available.
 
-See the [Changelog](CHANGELOG.md) and [official release notes](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.2.0) for details.
+See the [Changelog](CHANGELOG.md) and [official release notes](https://github.com/evoralph/Fightcade-Turbo-Detector/releases/tag/v3.2.1) for details.
 
 ---
 
@@ -134,7 +134,6 @@ Access locally saved replay data without downloading the same replay again.
 - Persistent local replay cache
 - Replay cache management
 - Saved replay reanalysis
-- Replay chat extraction
 - Replay folder access
 
 ### Reporting
@@ -357,7 +356,7 @@ Detected input patterns do not constitute definitive proof of cheating, turbo us
 
 High CPS measurements, consistent input timing, repeated sequences, and frame-perfect inputs should always be evaluated within the appropriate gameplay context.
 
-Replay decoding, input analysis, and chat extraction may have limitations.
+Replay decoding and input analysis may have limitations.
 
 The application analyzes recorded replay data and does not directly inspect a player's physical controller or input hardware.
 
